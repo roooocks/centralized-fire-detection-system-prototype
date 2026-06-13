@@ -1,0 +1,51 @@
+@import './tailwind.css';
+
+:root {
+  color-scheme: dark;
+  --app-bg: #0b1117;
+  --panel: #131a22;
+  --panel-2: #18212b;
+  --panel-3: #1f2b37;
+  --map-bg: #d9e0e5;
+  --map-label: #24323f;
+  --line: #2b3743;
+  --line-strong: #445464;
+  --text-main: #edf2f6;
+  --text-dim: #97a7b6;
+  --accent: #6f8ca7;
+  --status-disconnect: #788899;
+  --status-active: #359b6a;
+  --status-suspect: #f59e0b;
+  --status-alert: #e14f3d;
+  font-family: Bahnschrift, "Segoe UI", "Arial Narrow", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--app-bg);
+  color: var(--text-main);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.monitor-grid {
+  background-image:
+    linear-gradient(rgba(19, 26, 34, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(19, 26, 34, 0.04) 1px, transparent 1px);
+  background-position: -1px -1px;
+  background-size: 28px 28px;
+}
